@@ -19,3 +19,10 @@ All API endpoints are guarded with Javascript Web Token (JWT). Therefore, In ord
 |api/geriatric/add | `POST`  | _{name: 'name of geriatric', surname: 'surname of geriatric, gsm: 'gsm of geriatric '}_ | Add new geriatric |
 |api/geriatric/update/telegram/chat_id | `PUT`  | _{telegram_chat_id: 'telegram chat id', public_key: 'public key of geriatric'}_ | Update telegram chat id so that relative can learn situation via telegram |
 
+## Relatives
+
+| Route | Http Verb | Post Body | Description |
+| ------ | ------ | ------ | ------ |
+|api/relative/add | `POST`  | _{name:'',surname:'',gsm:'',email:'',geriatric_id:''} _ | Add new geriatric |
+
+
