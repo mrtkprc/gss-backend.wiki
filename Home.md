@@ -1,4 +1,5 @@
-Welcome to Geriatric Surveillance System.
+## Welcome to Geriatric Surveillance System
+***
 
 Geriatric Surveillance System (GSS) is a system that allows elderly people living alone to be monitored by their loved ones with the help of the sensor. Therefore, the project consists of three phases. These phases are hardware design, backend  and fronted implementation. 
 
