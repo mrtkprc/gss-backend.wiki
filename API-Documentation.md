@@ -23,6 +23,6 @@ All API endpoints are guarded with Javascript Web Token (JWT). Therefore, In ord
 
 | Route | Http Verb | Post Body | Description |
 | ------ | ------ | ------ | ------ |
-|api/relative/add | `POST`  | _{name:'',surname:'',gsm:'',email:'',geriatric_id:''} _ | Add new geriatric |
+|api/relative/add | `POST`  | _{name:'',surname:'',gsm:'',email:'',geriatric_id:''} _ | Add new relative|
 
 
