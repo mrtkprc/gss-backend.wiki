@@ -1,1 +1,7 @@
-Welcome to the gss-backend wiki!
+Welcome to Geriatric Surveillance System.
+
+Geriatric Surveillance System (GSS) is a system that allows elderly people living alone to be monitored by their loved ones with the help of the sensor. Therefore, the project consists of three phases. These phases are hardware design, backend  and fronted implementation. 
+
+In Hardware Design, Arduino and NodeMCU are used to perform receiving signal from home.
+
+Backend Implementation is handled with NodeJS. Also, Rest API is created and related documenation is found in API Documentation Page. (Click to view API Documentation)
