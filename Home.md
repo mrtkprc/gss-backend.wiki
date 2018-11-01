@@ -5,4 +5,4 @@ Geriatric Surveillance System (GSS) is a system that allows elderly people livin
 
 In Hardware Design, Arduino and NodeMCU are used to perform receiving signal from home.
 
-Backend Implementation is handled with NodeJS. Also, Rest API is created and related documenation is found in API Documentation Page. (Click to view API Documentation)
+Backend Implementation is handled with NodeJS. Also, Rest API is created and related documenation is found in API Documentation Page. ([API Documentation](https://github.com/mrtkprc/gss-backend/wiki/API-Documentation-Index)to view API Documentation)
